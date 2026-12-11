@@ -37,6 +37,7 @@
     "xml-js": "1.6.11"
   },
   "devDependencies": {
+<<<<<<< a032d9f866bcb9510d19c64d7a50b7af4f07ebf0
     "@eslint/eslintrc": "^3.3.5",
     "@eslint/js": "10.0.1",
     "@types/node": "26.6.11",
@@ -52,5 +53,26 @@
     "typescript": "6.0.2",
     "vite": "^8.4.1",
     "vitest": "5.1.2"
+=======
+    "@types/node": "26.6.5",
+    "@typescript-eslint/eslint-plugin": "8.72.1",
+    "@typescript-eslint/parser": "8.72.1",
+    "@typescript/native": "npm:typescript@7.0.2",
+    "@vercel/ncc": "0.45.0",
+    "eslint": "10.13.0",
+    "glob": "13.0.6",
+    "globals": "17.13.0",
+    "prettier": "3.9.10",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "vitest": "5.0.5"
+  },
+  "overrides": {
+    "fast-uri": "4.2.3",
+    "nanoid": "6.0.2",
+    "undici": "8.12.3",
+    "minimatch@10": {
+      "brace-expansion": "5.0.12"
+    }
+>>>>>>> aff8f04da9efba7d07bed03a7a4e7cc8e0d936cd
   }
 }

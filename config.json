@@ -5,8 +5,13 @@
   "action_type": "node",
   "upstream": {
     "repository": "mikepenz/action-junit-report",
-    "synced_tag": "v6.4.2",
-    "synced_commit": "d9f48fc87bc235f7e214acf696ca5abc0a986f16",
+    "synced_tag": "v6.7.1",
+    "synced_commit": "a16be3a69023e9bd7e748ede768b3282ea7b30ce",
     "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "package"
   }
 }
