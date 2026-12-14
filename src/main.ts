@@ -92,7 +92,9 @@ export async function run(): Promise<void> {
       try {
         moduleRegex = new RegExp(moduleReports)
       } catch (error) {
-        core.warning(`⚠️ Ignoring input 'module_reports': '${moduleReports}' is not a valid regular expression (${error})`)
+        core.warning(
+          `⚠️ Ignoring input 'module_reports': '${moduleReports}' is not a valid regular expression (${error})`
+        )
       }
     }
     if (moduleRegex && core.getInput('group_reports') === 'false') {
