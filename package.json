@@ -1,6 +1,6 @@
 {
   "name": "action-junit-report",
-  "version": "6.4.0",
+  "version": "6.7.1",
   "private": true,
   "description": "junit report action",
   "main": "lib/main.js",
@@ -37,20 +37,25 @@
     "xml-js": "1.6.11"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.5",
-    "@eslint/js": "10.0.1",
     "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
     "@typescript/native": "7.0.2",
     "@vercel/ncc": "0.45.0",
     "eslint": "10.16.0",
-    "eslint-plugin-github": "^6.1.2",
     "glob": "15.0.0",
     "globals": "17.14.0",
     "prettier": "3.10.1",
     "typescript": "6.0.2",
     "vite": "^8.4.1",
     "vitest": "5.1.2"
+  },
+  "overrides": {
+    "fast-uri": "4.2.3",
+    "nanoid": "6.0.2",
+    "undici": "8.12.3",
+    "minimatch@10": {
+      "brace-expansion": "5.0.12"
+    }
   }
 }
